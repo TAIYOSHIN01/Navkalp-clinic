@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin · Navvkalp</title>
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&f[]=general-sans@400,500,600&f[]=zodiak@400,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/admin.css" />
+</head>
+<body class="admin-body admin-app">
+  <header class="admin-top">
+    <div>
+      <p class="admin-kicker">Navvkalp</p>
+      <h1>Dashboard</h1>
+    </div>
+    <div class="admin-top-actions">
+      <a href="/" target="_blank" rel="noopener">View site ↗</a>
+      <form method="post" action="/admin/logout">
+        <button type="submit" class="admin-btn admin-btn-ghost">Log out</button>
+      </form>
+    </div>
+  </header>
+
+  <% if (flash) { %>
+  <p class="admin-flash" role="status"><%= flash %></p>
+  <% } %>
+
+  <nav class="admin-tabs">
+    <a href="/admin?tab=bookings" class="<%= tab === 'bookings' ? 'is-active' : '' %>">Bookings</a>
+    <a href="/admin?tab=content" class="<%= tab === 'content' ? 'is-active' : '' %>">Content</a>
+  </nav>
+
+  <% if (tab === 'bookings') { %>
+  <section class="admin-panel">
+    <div class="admin-stats">
+      <div class="admin-stat">
+        <span class="admin-stat-num"><%= stats.today %></span>
+        <span class="admin-stat-label">Today</span>
+      </div>
+      <div class="admin-stat">
+        <span class="admin-stat-num"><%= stats.pending %></span>
+        <span class="admin-stat-label">Pending</span>
+      </div>
+      <div class="admin-stat">
+        <span class="admin-stat-num"><%= stats.total %></span>
+        <span class="admin-stat-label">Total</span>
+      </div>
+    </div>
+
+    <% if (!bookings.length) { %>
+    <p class="admin-empty">No bookings yet.</p>
+    <% } else { %>
+    <div class="admin-table-wrap">
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Service</th>
+            <th>Date</th>
+            <th>Slot</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% bookings.forEach(function(b){ %>
+          <tr>
+            <td><%= b.name %></td>
+            <td><a href="tel:+91<%= b.phone %>">+91 <%= b.phone %></a></td>
+            <td><%= b.service %></td>
+            <td><%= b.date %></td>
+            <td><%= b.slot %></td>
+            <td><span class="pill pill-<%= b.status %>"><%= b.status %></span></td>
+            <td class="admin-actions">
+              <% if (b.status !== 'confirmed') { %>
+              <form method="post" action="/admin/bookings/<%= b.id %>/status">
+                <input type="hidden" name="status" value="confirmed" />
+                <button type="submit" class="admin-btn admin-btn-sm">Confirm</button>
+              </form>
+              <% } %>
+              <% if (b.status !== 'cancelled') { %>
+              <form method="post" action="/admin/bookings/<%= b.id %>/status">
+                <input type="hidden" name="status" value="cancelled" />
+                <button type="submit" class="admin-btn admin-btn-sm admin-btn-ghost">Cancel</button>
+              </form>
+              <% } %>
+            </td>
+          </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+    <% } %>
+  </section>
+  <% } %>
+
+  <% if (tab === 'content') { %>
+  <section class="admin-panel">
+    <form method="post" action="/admin/content" class="admin-form content-form">
+      <fieldset>
+        <legend>Announcement banner</legend>
+        <p class="field-hint">Shown as a slim bar above the public site nav when visible.</p>
+        <label for="announcementText">Text</label>
+        <input type="text" id="announcementText" name="announcementText" maxlength="280" value="<%= clinic.announcement && clinic.announcement.text ? clinic.announcement.text : '' %>" />
+        <label class="check-label">
+          <input type="checkbox" name="announcementVisible" <%= clinic.announcement && clinic.announcement.visible ? 'checked' : '' %> />
+          Visible on homepage
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Contact</legend>
+        <label for="phone">Phone (display)</label>
+        <input type="text" id="phone" name="phone" value="<%= clinic.phone %>" />
+        <label for="addressLine1">Address line 1</label>
+        <input type="text" id="addressLine1" name="addressLine1" value="<%= clinic.address.line1 %>" />
+        <label for="addressLine2">Address line 2</label>
+        <input type="text" id="addressLine2" name="addressLine2" value="<%= clinic.address.line2 %>" />
+        <label for="landmark">Landmark</label>
+        <input type="text" id="landmark" name="landmark" value="<%= clinic.address.landmark %>" />
+        <label for="hoursSummary">Hours one-liner</label>
+        <input type="text" id="hoursSummary" name="hoursSummary" value="<%= clinic.hoursSummary %>" />
+      </fieldset>
+
+      <fieldset>
+        <legend>Services</legend>
+        <% (clinic.services || []).forEach(function(svc, i){ %>
+        <div class="service-edit">
+          <label>Service <%= i + 1 %> title</label>
+          <input type="text" name="serviceTitle_<%= i %>" value="<%= svc.title %>" />
+          <label>Description</label>
+          <textarea name="serviceDesc_<%= i %>" rows="2"><%= svc.description %></textarea>
+        </div>
+        <% }) %>
+      </fieldset>
+
+      <fieldset>
+        <legend>Testimonials</legend>
+        <p class="field-hint">Only visible items appear on the public site. Never invent patient quotes.</p>
+        <input type="hidden" name="tCount" value="<%= (clinic.testimonials || []).length %>" />
+        <% (clinic.testimonials || []).forEach(function(t, i){ %>
+        <div class="service-edit">
+          <label>Name</label>
+          <input type="text" name="tName_<%= i %>" value="<%= t.name %>" />
+          <label>Quote</label>
+          <textarea name="tText_<%= i %>" rows="2"><%= t.text %></textarea>
+          <label>Rating (1–5)</label>
+          <input type="number" name="tRating_<%= i %>" min="1" max="5" value="<%= t.rating || 5 %>" />
+          <label class="check-label">
+            <input type="checkbox" name="tVisible_<%= i %>" value="on" <%= t.visible ? 'checked' : '' %> />
+            Visible
+          </label>
+        </div>
+        <% }) %>
+        <div class="service-edit">
+          <h3>Add testimonial</h3>
+          <label>Name</label>
+          <input type="text" name="newTestimonialName" />
+          <label>Quote</label>
+          <textarea name="newTestimonialText" rows="2"></textarea>
+          <label class="check-label">
+            <input type="checkbox" name="newTestimonialVisible" value="on" />
+            Visible on site
+          </label>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="admin-btn">Save content</button>
+    </form>
+  </section>
+  <% } %>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin login · Navvkalp</title>
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&f[]=general-sans@400,500,600&f[]=zodiak@400,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/admin.css" />
+</head>
+<body class="admin-body">
+  <main class="login-card">
+    <p class="admin-kicker">Navvkalp Clinic</p>
+    <h1>Admin login</h1>
+    <p class="login-lead">Demo dashboard — password in run instructions.</p>
+    <% if (error) { %>
+    <p class="admin-alert admin-alert-error" role="alert"><%= error %></p>
+    <% } %>
+    <form method="post" action="/admin/login" class="admin-form">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required autofocus />
+      <button type="submit" class="admin-btn">Sign in</button>
+    </form>
+    <p class="login-back"><a href="/">← Back to site</a></p>
+  </main>
+</body>
+</html>

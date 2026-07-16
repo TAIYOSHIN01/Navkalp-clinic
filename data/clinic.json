@@ -1,0 +1,354 @@
+{
+  "name": "Navvkalp Physiotherapy Clinic",
+  "shortName": "Navv Kalp",
+  "tagline": "Healing with Care",
+  "phone": "+91 96766 71005",
+  "phoneTel": "+919676671005",
+  "phoneWhatsApp": "919676671005",
+  "metaDescription": "Navvkalp Physiotherapy Clinic, Raipur — Healing with Care. Dr. Sushmita Dixit (PT), MPT Orthopedics & MS Psychology. 17+ years.",
+  "address": {
+    "line1": "C-41, Gayatri Nagar, Shankar Nagar",
+    "line2": "Raipur, Chhattisgarh – 492001",
+    "landmark": "Near Jagannath Mandir",
+    "full": "C-41, Gayatri Nagar, Shankar Nagar, Raipur – 492001"
+  },
+  "mapsQuery": "C-41 Gayatri Nagar Shankar Nagar Raipur 492001",
+  "mapsEmbed": "https://maps.google.com/maps?q=C-41%20Gayatri%20Nagar%20Shankar%20Nagar%20Raipur%20492001&t=&z=16&ie=UTF8&iwloc=&output=embed",
+  "hours": [
+    {
+      "label": "Mon–Sat",
+      "slots": [
+        {
+          "time": "8:00",
+          "period": "AM – 12:30 PM"
+        },
+        {
+          "time": "9:30",
+          "period": "AM – 6:30 PM"
+        }
+      ],
+      "closed": false
+    },
+    {
+      "label": "Sunday",
+      "slots": [],
+      "closed": true
+    }
+  ],
+  "hoursSummary": "Mon–Sat · 8:00 AM–12:30 PM & 9:30 AM–6:30 PM · Sunday closed",
+  "slotConfig": {
+    "start": "08:00",
+    "end": "18:30",
+    "intervalMinutes": 30,
+    "closedWeekdays": [
+      0
+    ]
+  },
+  "announcement": {
+    "text": "",
+    "visible": false
+  },
+  "hero": {
+    "kicker": "Raipur · 17+ years",
+    "lineMain": "Move again.",
+    "lineSubBefore": "A plan that treats ",
+    "headlineEm": "body & mind",
+    "lead": "Led by Dr. Sushmita Dixit — orthopedic physiotherapy with psychological insight.",
+    "image": "/assets/hero.jpg",
+    "imageAlt": "Dr. Sushmita Dixit guiding a patient through a careful stretch at Navvkalp Physiotherapy Clinic"
+  },
+  "story": {
+    "hint": "Scroll to explore",
+    "panels": [
+      {
+        "id": "welcome",
+        "kicker": "Raipur · 17+ years",
+        "title": "Move again.",
+        "titleEm": "body & mind",
+        "titleBefore": "A plan that treats ",
+        "lead": "Led by Dr. Sushmita Dixit — orthopedic physiotherapy with psychological insight.",
+        "image": "/assets/story-01.jpg",
+        "imageAlt": "Physiotherapy care in a bright modern clinic",
+        "cta": true
+      },
+      {
+        "id": "doctor",
+        "kicker": "Your clinician",
+        "title": "Care that hears the whole person.",
+        "titleEm": null,
+        "titleBefore": null,
+        "lead": "MPT Orthopedics + MS Psychology — root-cause diagnosis, gentler pacing, and plans you understand.",
+        "image": "/assets/story-02.jpg",
+        "imageAlt": "Dr. Sushmita Dixit in the Navvkalp clinic",
+        "name": "Dr. Sushmita Dixit",
+        "cta": false
+      },
+      {
+        "id": "trust",
+        "kicker": "Why patients stay",
+        "title": "Seventeen years of hands-on healing.",
+        "titleEm": null,
+        "titleBefore": null,
+        "lead": "Back & neck, sports, neuro recovery, women’s health, posture, and home care — one trusted clinic near Jagannath Mandir.",
+        "image": "/assets/story-03.jpg",
+        "imageAlt": "Advanced physiotherapy techniques at Navvkalp",
+        "showStats": true,
+        "cta": true
+      }
+    ]
+  },
+  "doctor": {
+    "name": "Dr. Sushmita Dixit",
+    "credentials": [
+      "MPT Orthopedics",
+      "MS Psychology",
+      "PT"
+    ],
+    "photo": "/assets/doctor.jpg",
+    "photoAlt": "Dr. Sushmita Dixit (PT), lead physiotherapist at Navvkalp",
+    "messageKicker": "A message from your clinician",
+    "messageTitleBefore": "Why I treat the person — not only the ",
+    "messageTitleEm": "pain",
+    "bio": [
+      "I am Dr. Sushmita Dixit, a physiotherapist with an MPT in Orthopedics and an MS in Psychology. For more than seventeen years in healthcare, I have watched patients recover faster when we respect both the biomechanics of injury and the fear that travels with it.",
+      "At Navvkalp — “Navv Kalp” — care is a little gentler, a little more patient. We explain root causes (how flat feet can drive knee pain, how posture shapes neck strain), then teach self-care you can carry home. Physical therapy and psychological well-being are not separate visits; they are one plan."
+    ],
+    "expertise": [
+      "Musculoskeletal & Orthopedic",
+      "Robotic Physiotherapy",
+      "Manual Therapy",
+      "Neuro-rehabilitation",
+      "Sports Injuries",
+      "Cupping",
+      "Dry Needling",
+      "Taping",
+      "Biomechanical & Postural Correction",
+      "Chiropractic adjustments",
+      "PIVD (slipped disc)",
+      "Sciatica pain management",
+      "Sports fracture rehab",
+      "Head & neck pain",
+      "Hydrotherapy",
+      "Magnetic therapy",
+      "Mobilization"
+    ]
+  },
+  "philosophy": {
+    "quote": "Your body isn't broken. It's a system designed for flow. When safety returns, clarity follows.",
+    "paragraphs": []
+  },
+  "promises": {
+    "kicker": "Our promises",
+    "titleBefore": "What you can rely on in every ",
+    "titleEm": "session",
+    "items": [
+      {
+        "number": "01",
+        "title": "Root-cause diagnosis",
+        "description": "We trace the chain of pain before treating the loudest symptom."
+      },
+      {
+        "number": "02",
+        "title": "Education before treatment",
+        "description": "You leave understanding why it hurts — and what protects progress at home."
+      },
+      {
+        "number": "03",
+        "title": "Cleanliness & sanitation",
+        "description": "A clinic held to high hygiene standards so you feel safe the moment you arrive."
+      },
+      {
+        "number": "04",
+        "title": "All-female expert team",
+        "description": "Experienced women therapists — privacy, comfort, and clinical skill together."
+      }
+    ]
+  },
+  "careStandards": [],
+  "services": [
+    {
+      "id": "back-neck",
+      "number": "01",
+      "title": "Back & neck pain",
+      "description": "PIVD (slipped disc), sciatica, head & neck strain, postural load.",
+      "meta": "Orthopedic care · Manual therapy · Chiropractic adjustments",
+      "image": "/assets/concern-back.jpg",
+      "imageAlt": "Manual therapy for back and neck care at Navvkalp"
+    },
+    {
+      "id": "sports",
+      "number": "02",
+      "title": "Sports injury",
+      "description": "Athlete rehab, fractures, return-to-play pathways built for durable recovery.",
+      "meta": "Sports physio · Taping · Fracture rehabilitation",
+      "image": "/assets/concern-sports.jpg",
+      "imageAlt": "Sports injury taping and athlete rehabilitation"
+    },
+    {
+      "id": "neuro",
+      "number": "03",
+      "title": "Stroke & neuro recovery",
+      "description": "Progressive neurophysiotherapy after stroke, paralysis, or neurological impairment.",
+      "meta": "Neuro-rehab · Robotic physiotherapy · Functional goals",
+      "image": "/assets/concern-neuro.jpg",
+      "imageAlt": "Neuro-rehabilitation with parallel bar walking support"
+    },
+    {
+      "id": "womens-health",
+      "number": "04",
+      "title": "Women’s health",
+      "description": "Specialized care by an all-female therapist team — dignity and clinical skill.",
+      "meta": "Women’s health physiotherapy",
+      "image": "/assets/concern-women.jpg",
+      "imageAlt": "Women’s health physiotherapy consultation"
+    },
+    {
+      "id": "joint-posture",
+      "number": "05",
+      "title": "Joint & posture",
+      "description": "Biomechanical correction, joint mobility, cupping, dry needling, mobilization.",
+      "meta": "Musculoskeletal · Advanced techniques",
+      "image": "/assets/concern-posture.jpg",
+      "imageAlt": "Biomechanical and postural assessment"
+    },
+    {
+      "id": "home-care",
+      "number": "06",
+      "title": "Can’t visit? Home care",
+      "description": "Expert physiotherapy at your doorstep for severe conditions or limited mobility.",
+      "meta": "Home visits · Raipur",
+      "image": "/assets/concern-home.jpg",
+      "imageAlt": "Home visit physiotherapy session"
+    }
+  ],
+  "treatments": {
+    "kicker": "Find your treatment",
+    "titleBefore": "Start with what you’re feeling — not a service ",
+    "titleEm": "menu"
+  },
+  "why": {
+    "kicker": "Why choose Navvkalp",
+    "titleBefore": "Three reasons patients trust this ",
+    "titleEm": "clinic",
+    "items": [
+      {
+        "id": "years",
+        "statCount": 17,
+        "statSuffix": "+",
+        "statLabel": "Years in healthcare",
+        "title": "Depth of clinical experience",
+        "description": "Seventeen years of practice informing assessment, pacing, and honest goal-setting.",
+        "image": "/assets/why-years.jpg",
+        "imageAlt": "Clinical care at Navvkalp after years of practice",
+        "reverse": false
+      },
+      {
+        "id": "holistic",
+        "title": "Dual-degree holistic method",
+        "description": "bridges physical recovery and psychological steadiness — the clinic’s differentiator.",
+        "showDoctorCreds": true,
+        "image": "/assets/why-doctor.jpg",
+        "imageAlt": "Dr. Sushmita Dixit in the Navvkalp clinic",
+        "reverse": true
+      },
+      {
+        "id": "techniques",
+        "title": "Advanced techniques, carefully chosen",
+        "description": "Cupping, dry needling, taping, hydrotherapy, robotic physiotherapy, magnetic therapy, and chiropractic adjustments — selected for the condition, never as a one-size protocol.",
+        "images": [
+          {
+            "src": "/assets/tech-cupping.jpg",
+            "alt": "Cupping therapy close-up"
+          },
+          {
+            "src": "/assets/tech-needling.jpg",
+            "alt": "Dry needling close-up"
+          },
+          {
+            "src": "/assets/tech-taping.jpg",
+            "alt": "Kinesiology taping close-up"
+          }
+        ],
+        "reverse": false
+      }
+    ]
+  },
+  "techniques": [
+    {
+      "name": "Cupping",
+      "description": "Soft-tissue release and recovery support for tight, overworked muscles.",
+      "image": "/assets/tech-cupping.jpg"
+    },
+    {
+      "name": "Dry Needling",
+      "description": "Myofascial trigger-point work to ease deep muscle tension and referred pain.",
+      "image": "/assets/tech-needling.jpg"
+    },
+    {
+      "name": "Taping",
+      "description": "Support, proprioception, and load ease for joints during rehab and sport.",
+      "image": "/assets/tech-taping.jpg"
+    }
+  ],
+  "journey": {
+    "kicker": "Your first visit",
+    "titleBefore": "A clear path from first contact to guided ",
+    "titleEm": "recovery",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Consultation",
+        "description": "Share what hurts, how long it has lasted, and whether you need clinic or home care."
+      },
+      {
+        "number": "02",
+        "title": "Assessment",
+        "description": "Hands-on evaluation of movement, posture, and the chain of cause behind the pain."
+      },
+      {
+        "number": "03",
+        "title": "Treatment plan",
+        "description": "A paced plan using manual therapy and advanced techniques matched to your condition."
+      },
+      {
+        "number": "04",
+        "title": "Guided recovery",
+        "description": "Self-care education and daily habits so progress continues between sessions."
+      }
+    ]
+  },
+  "stats": [
+    {
+      "count": 17,
+      "suffix": "+",
+      "label": "Years in healthcare",
+      "textOnly": false
+    },
+    {
+      "count": 6,
+      "suffix": "",
+      "label": "Core specializations",
+      "textOnly": false
+    },
+    {
+      "text": "Mon–Sat",
+      "label": "Clinic hours open",
+      "textOnly": true
+    }
+  ],
+  "visit": {
+    "kicker": "Visit us",
+    "titleBefore": "Come as you are. Leave moving ",
+    "titleEm": "better"
+  },
+  "booking": {
+    "kicker": "Book an appointment",
+    "titleBefore": "Reserve a slot that fits your ",
+    "titleEm": "recovery",
+    "lead": "Choose a service, date, and time. We’ll hold the slot as pending until you confirm on WhatsApp."
+  },
+  "testimonials": [],
+  "footer": {
+    "copy": "© 2026 Navvkalp Physiotherapy Clinic."
+  }
+}

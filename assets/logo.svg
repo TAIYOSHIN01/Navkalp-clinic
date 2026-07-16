@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" role="img" aria-label="Navvkalp">
+  <defs>
+    <linearGradient id="nkBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E88E5"/>
+      <stop offset="100%" stop-color="#1565C0"/>
+    </linearGradient>
+    <linearGradient id="nkGold" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#F9A825"/>
+      <stop offset="100%" stop-color="#FDD835"/>
+    </linearGradient>
+  </defs>
+  <!-- Open hands (green) -->
+  <path d="M28 62 C38 48 48 48 58 62 C68 48 78 48 88 62" fill="none" stroke="#7CB342" stroke-width="4" stroke-linecap="round"/>
+  <path d="M34 58 C42 50 50 50 58 58 C66 50 74 50 82 58" fill="none" stroke="#7CB342" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  <!-- Leaping figure (amber) -->
+  <circle cx="118" cy="18" r="6" fill="url(#nkGold)"/>
+  <path d="M118 26 C116 36 115 44 118 50 C121 56 124 62 122 70" fill="none" stroke="url(#nkGold)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="1.5 3.5"/>
+  <path d="M118 34 L108 42 M118 34 L130 40 M118 50 L108 64 M118 50 L130 66" fill="none" stroke="url(#nkGold)" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- NK monogram -->
+  <text x="8" y="48" font-family="Georgia, serif" font-size="42" font-weight="700" fill="url(#nkBlue)">NK</text>
+</svg>
